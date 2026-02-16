@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cricket Hit Hub</title>
+<style>
+body {font-family: Arial; text-align:center; background:#f4f4f4;}
+.container {padding:50px;}
+button {padding:15px 30px; font-size:18px; background:#ff4500; color:white; border:none; border-radius:5px;}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🏏 Welcome to Cricket Hit Hub</h1>
+<p>Match Analysis | Fantasy Tips | Player Stats</p>
+<button>Join Now</button>
+</div>
+</body>
+</html>
